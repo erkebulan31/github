@@ -1,0 +1,163 @@
+body{
+    margin:0;
+    font-family: 'Space Mono', monospace;
+    background:#141d2f;
+    color:white;
+}
+
+.container{
+    width:730px;
+    margin:80px auto;
+}
+
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+}
+
+.mode{
+    font-size:14px;
+    letter-spacing:2px;
+    cursor:pointer;
+    opacity:0.8;
+}
+
+
+.search{
+    background:#1e2a47;
+    padding:10px;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.search input{
+    flex:1;
+    background:none;
+    border:none;
+    outline:none;
+    color:white;
+    font-size:16px;
+    padding:15px;
+}
+
+.search button{
+    background:#0079ff;
+    border:none;
+    color:white;
+    padding:14px 30px;
+    border-radius:10px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+
+.card{
+    background:#1e2a47;
+    padding:40px;
+    border-radius:15px;
+    display:flex;
+    gap:40px;
+}
+
+.avatar img{
+    width:120px;
+    border-radius:50%;
+}
+
+.info{
+    flex:1;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:5px;
+}
+
+.top h2{
+    margin:0;
+    font-size:22px;
+}
+
+.join{
+    color:#c4d4ff;
+    font-size:14px;
+}
+
+.username{
+    color:#0079ff;
+    margin-bottom:20px;
+}
+
+.bio{
+    color:#9aa4c6;
+    margin-bottom:25px;
+}
+
+
+.stats{
+    background:#141d2f;
+    padding:20px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.stats div{
+    text-align:center;
+}
+
+.stats p{
+    margin:0;
+    font-size:13px;
+    color:#9aa4c6;
+}
+
+.stats b{
+    font-size:18px;
+}
+
+
+.extra{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    font-size:14px;
+    color:#c4d4ff;
+}
+
+
+.light{
+    background:#f6f8ff;
+    color:#2b3442;
+}
+
+.light .search,
+.light .card{
+    background:white;
+}
+
+.light .stats{
+    background:#f6f8ff;
+}
+
+.light .bio,
+.light .stats p{
+    color:#4b6a9b;
+}
+
+.light .join,
+.light .extra{
+    color:#4b6a9b;
+}
